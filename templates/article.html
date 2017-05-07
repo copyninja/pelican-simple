@@ -1,10 +1,6 @@
 {% extends "base.html" %}
-{% block menu %}
-      | <a href="{{ SITEURL }}">Home</a> |
-      {% for p in PAGES %}
-      | <a href="{{ SITEURL}}/{{p.url}}">{{p.title}}</a> |
-      {% endfor %}
-{% endblock %}
+{% block title %} {{ article.title}} {%endblock title %}
+{% block home %} | <a href="{{ SITEURL }}">Home</a> | {% endblock %}
 {% block article %}
 <h1><a href="{{ SITEURL }}/{{ article.url}}">{{
     article.title |striptags }}</a></h1>

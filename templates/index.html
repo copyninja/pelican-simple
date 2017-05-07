@@ -1,11 +1,6 @@
 {% extends "base.html" %}
-{% block menu %}
-      {% for p in PAGES %}
-      | <a href="{{ SITEURL}}/{{p.url}}">{{p.title}}</a> |
-      {% endfor %}
-<h1><a href="{{ SITEURL }}">Home</a></h1>
-{% endblock %}
 {% block content %}
+<h1><a href="{{ SITEURL }}">Random Ramblings</a></h1>
 <section id="content">
 {% block content_title %}
 <h2>All articles</h2>
